@@ -15,9 +15,10 @@ Este é o meu portfólio pessoal, desenvolvido como uma página HTML estática c
 
 ## Estrutura do Projeto
 
-- `myportfolio.html` - Arquivo principal do portfólio
+- `index.html` - Arquivo principal do portfólio
 - `assets/` - Diretório para imagens e recursos estáticos
   - `img/` - Imagens do projeto
+- `vercel.json` - Configuração para deploy no Vercel
 
 ## Funcionalidades
 
@@ -32,9 +33,15 @@ Este é o meu portfólio pessoal, desenvolvido como uma página HTML estática c
 
 ## Como Usar
 
+### Localmente
 1. Clone este repositório
-2. Abra o arquivo `myportfolio.html` em seu navegador
+2. Abra o arquivo `index.html` em seu navegador
 3. Ou use um servidor local para visualizar
+
+### Deploy no Vercel
+1. Conecte este repositório ao Vercel
+2. O Vercel detectará automaticamente que é um site estático
+3. O site será publicado automaticamente
 
 ## Autor
 
